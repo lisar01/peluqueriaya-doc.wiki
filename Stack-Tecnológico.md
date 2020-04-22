@@ -1,0 +1,1 @@
+![Imagen de stack tecnologico](https://github.com/lisar01/peluqueriaya-doc/blob/master/Arquitectura%20stack%20tecnologico.jpg)
