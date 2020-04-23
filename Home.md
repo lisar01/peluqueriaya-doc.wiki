@@ -14,7 +14,7 @@ La aplicación es una plataforma web de contratación de profesionales del pelo 
 * Edición de información y preferencias del envío de correo electrónico.
 
 ## A futuro
-* Manejo del pago del servicio adquirido.
+* Manejo del pago online del servicio adquirido.
 * Reserva de turnos.
 * Mensajería instantánea entre cliente y peluquero.
 
