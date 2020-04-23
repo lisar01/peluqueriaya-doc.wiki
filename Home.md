@@ -12,6 +12,7 @@ La aplicación es una plataforma web de contratación de profesionales del pelo 
 * Búsqueda de peluqueros cercanos según diferentes filtros y ordenados de diferentes formas.
 * Gestión de turnos: pedir, confirmar, puntuar y manejar disponibilidad.
 * Edición de información y preferencias del envío de correo electrónico.
+* Notificaciones por e-mail.
 
 ## A futuro
 * Manejo del pago online del servicio adquirido.
