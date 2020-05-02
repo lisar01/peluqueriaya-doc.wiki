@@ -7,6 +7,7 @@
 * Visualizar los servicios del peluquero
 
 ## Casos de Uso
+![Casos de uso Entrega 1](https://github.com/lisar01/peluqueriaya-doc/blob/master/Casos-de-usos.jpg)
 
 ### Autocompletar ubicación
 * El usuario ve un icono de cargando cuando se carga la lista de ubicaciones.
